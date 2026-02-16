@@ -71,68 +71,18 @@ Open the frontend in your browser at the address shown by Vite (usually `http://
 - `frontend/src/App.jsx` — main React app
 - `frontend/src/components/Player.jsx` — audio player UI
 
-## Contributors / Project Submission
+## Contributor
 
-Project Submitted By
+- Name: Kamlesh Shinde
 
-Name: Sushank Dahiwadkar
+- College Name: Dr DY Patil College, Talegaon
 
-College Name: BITS Pilani
+- Branch: Computer Engineering
 
-Branch: Data Science
+- Email: kamleshshinde2210@gmail.com
 
-Email: sushank@gmail.com
-
-Expected Degree Completion Year: 2026
-
-Name: Swapneel Petkar
-
-College Name: BITS Pilani
-
-Branch: Data Science
-
-Email: swapneel@gmail.com
-
-Expected Degree Completion Year: 2026
-
-Project Code: 45DP777
-
-Project Name (original submission): MERN Stack To-Do App
-
-Abstract (provided):
-
-> The MERN Stack To-Do App is a full-stack web application that allows users to create, update, and delete tasks. It provides a simple and intuitive interface for task management with user authentication, data persistence, and responsive UI. The project follows the CRUD (Create, Read, Update, Delete) operations and uses MongoDB as the database, Express.js as the backend framework, React for the frontend, and Node.js for server-side scripting.
-
-Domain: Web Development, Productivity
-
-Technologies Used: MongoDB, Express.js, React.js, Node.js
-
-Tools Used: VS Code, Postman, MongoDB Compass, Git & GitHub
-
-Project Link: GitHub Repository
-
-Instructions to run the project (as provided)
-
-```bash
-git clone <this-repo-url>
-cd <repo-root>
-
-# Backend
-cd backend
-npm install
-create a .env with MONGO_URI, PORT, JWT_SECRET
-npm run dev
-
-# Frontend
-cd ../frontend
-npm install
-npm run dev
-```
-
-Output Images / Screenshots / Files
-
-- (Add screenshots or exported assets here — place them in `frontend/public/` and link them below.)
+- Expected Degree Completion Year: 2027
 
 ---
 
-If you want, I can add example screenshots, update the submission metadata to say "Beatbox" instead of the To-Do app, or create a quick `postman` collection for the API. What would you like next?
+All other project information is listed above. If you'd like I can add screenshots, update any project metadata, or generate an API Postman collection next.
